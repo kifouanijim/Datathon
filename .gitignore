@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+demo_outputs_full_pipeline/
+demo_outputs_full_pipeline_agent2/
